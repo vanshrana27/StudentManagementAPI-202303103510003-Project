@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/Users/niyatii/StudentManagementAPI/StudentManagementAPI.csproj": {}
+    "d:\\StudentManagementAPI\\StudentManagementAPI\\StudentManagementAPI.csproj": {}
   },
   "projects": {
-    "/Users/niyatii/StudentManagementAPI/StudentManagementAPI.csproj": {
+    "d:\\StudentManagementAPI\\StudentManagementAPI\\StudentManagementAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/niyatii/StudentManagementAPI/StudentManagementAPI.csproj",
+        "projectUniqueName": "d:\\StudentManagementAPI\\StudentManagementAPI\\StudentManagementAPI.csproj",
         "projectName": "StudentManagementAPI",
-        "projectPath": "/Users/niyatii/StudentManagementAPI/StudentManagementAPI.csproj",
-        "packagesPath": "/Users/niyatii/.nuget/packages/",
-        "outputPath": "/Users/niyatii/StudentManagementAPI/obj/",
+        "projectPath": "d:\\StudentManagementAPI\\StudentManagementAPI\\StudentManagementAPI.csproj",
+        "packagesPath": "C:\\Users\\Dhruv\\.nuget\\packages\\",
+        "outputPath": "d:\\StudentManagementAPI\\StudentManagementAPI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/niyatii/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\Dhruv\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -88,7 +88,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
